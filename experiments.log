@@ -44,3 +44,4 @@ Timestamp: 2025-05-08T10:33:11, LR: 0.00516, Batch Size: 8
 Timestamp: 2025-05-08T14:50:51, LR: 0.00084, Batch Size: 16
 Timestamp: 2025-05-08T16:45:52, LR: 0.00416, Batch Size: 32
 Timestamp: 2025-05-08T17:45:10, LR: 0.00389, Batch Size: 32
+Timestamp: 2025-05-10T06:21:31, LR: 0.00702, Batch Size: 64
