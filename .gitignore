@@ -1,0 +1,25 @@
+# Model weights (too large for git)
+weights/
+
+# Trained tokenizer files (generated during training)
+tokenizer_*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# TensorBoard logs
+runs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
